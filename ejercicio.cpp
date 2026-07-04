@@ -17,7 +17,6 @@ float calcularVarianza(float arreglo[], int tamano, float media) {
     return sumaDiferencias / tamano;
 }
 
-
 float calcularDesviacion(float varianza) {
     if (varianza == 0) return 0;
     
